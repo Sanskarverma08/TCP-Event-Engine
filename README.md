@@ -134,12 +134,12 @@ RUST_LOG=debug ./target/release/engine
 
 | Spec | Value |
 |------|-------|
-| **Machine** | Acer Predator Helios Neo 16 (PHN16-72) |
+| **Machine** | Acer Predator Helios Neo 16 |
 | **CPU** | Intel Core i7-14700HX — 20 cores, 28 logical processors @ 2100 MHz |
 | **RAM** | 16.0 GB DDR5 |
 | **OS** | Microsoft Windows 11 Home (Build 26200) |
 | **Platform** | x64, UEFI, Virtualization-based security enabled |
-| **Rust** | 1.84+ (`--release`, LTO=true, codegen-units=1, panic=abort) |
+| **Rust** | 1.94.1 (`--release`, LTO=true, codegen-units=1, panic=abort) |
 | **Network** | Loopback (127.0.0.1) — single machine test |
 
 > Note: All benchmarks run on loopback. Cross-machine benchmarks over a physical NIC are in progress.
