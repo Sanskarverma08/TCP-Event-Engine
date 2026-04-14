@@ -1,0 +1,14 @@
+[package]
+name = "engine-bench"
+version = "0.1.0"
+edition = "2021"
+description = "Benchmark client for the TCP Event Engine"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+hdrhistogram = "7"
+bytes = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+engine-core = { path = "../core" }
+socket2 = "0.5"
